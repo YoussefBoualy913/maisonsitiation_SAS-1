@@ -1,8 +1,41 @@
-
+// Online C compiler to run C program online
 #include <stdio.h>
 
-int main() 
-    printf("pro");
+struct produit{
+    char  nom[50];
+    float prix;
+    int quantite;
+    int categorie;
+
+};
+void ajouterProduit(struct Produit inventaire[], int nb_produits){
+    char nome[50];
+    float prix;
+    int quantite;
+    int categorie;
+    for (int i=0 ;i<nb_produits;i++){
+    printf(" entrez les information de produit:%d\n",i+1);
+    printf("le nom:");
+    scanf("%s",&nome);
+    inventaire[i].nom=nome;
+    printf("le prix:");
+    scanf("%f",&prix);
+    inventaire[i].prix=prix;
+    printf("le la quantite:");
+    scanf("%d",&quantite);
+    inventaire[i].quantite=quantite;
+    printf("le catigore:");
+    scanf("%s",&categorie);
+    inventaire[i].categorie=categorie;
+    }
+}
+
+
+int main() {
+    char nome[50];
+    struct Produit inventaire[50];
+    
+    
 
     return 0;
 }
